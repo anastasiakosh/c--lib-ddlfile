@@ -1,0 +1,11 @@
+/Users/anastasiyakosheleva/ring-solution/src/RingLibrary/bin/Debug/net9.0/RingLibrary.deps.json
+/Users/anastasiyakosheleva/ring-solution/src/RingLibrary/bin/Debug/net9.0/RingLibrary.dll
+/Users/anastasiyakosheleva/ring-solution/src/RingLibrary/bin/Debug/net9.0/RingLibrary.pdb
+/Users/anastasiyakosheleva/ring-solution/src/RingLibrary/obj/Debug/net9.0/RingLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anastasiyakosheleva/ring-solution/src/RingLibrary/obj/Debug/net9.0/RingLibrary.AssemblyInfoInputs.cache
+/Users/anastasiyakosheleva/ring-solution/src/RingLibrary/obj/Debug/net9.0/RingLibrary.AssemblyInfo.cs
+/Users/anastasiyakosheleva/ring-solution/src/RingLibrary/obj/Debug/net9.0/RingLibrary.csproj.CoreCompileInputs.cache
+/Users/anastasiyakosheleva/ring-solution/src/RingLibrary/obj/Debug/net9.0/RingLibrary.dll
+/Users/anastasiyakosheleva/ring-solution/src/RingLibrary/obj/Debug/net9.0/refint/RingLibrary.dll
+/Users/anastasiyakosheleva/ring-solution/src/RingLibrary/obj/Debug/net9.0/RingLibrary.pdb
+/Users/anastasiyakosheleva/ring-solution/src/RingLibrary/obj/Debug/net9.0/ref/RingLibrary.dll
